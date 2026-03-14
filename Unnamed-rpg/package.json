@@ -1,0 +1,1 @@
+{\n  "name": "Unnamed RPG Engine",\n  "version": "1.0.0",\n  "description": "A role-playing game engine.",\n  "main": "index.js",\n  "scripts": {\n    "test": "echo 'Error: no test specified' && exit 1"\n  },\n  "author": "dullersquire-creator",\n  "license": "ISC",\n  "dependencies": {},\n  "devDependencies": {\n    "typescript": "^4.0.0"\n  }\n}
